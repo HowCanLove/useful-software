@@ -340,6 +340,15 @@ const SOFTWARE = [
     url: 'https://ditto-cp.sourceforge.io/', os: 'windows', category: 'productivity', price: 'oss'
   },
   {
+    name: 'NotchNook Windows',
+    desc: {
+      zh: '在 Windows 屏幕顶部的紧凑浮条中使用媒体控制、文件托盘、计时器、便签和编程代理状态。可试用 48 小时，一次购买可用于两台电脑。',
+      en: 'Media controls, a file tray, timers, notes and coding agent status in a compact pill at the top of your Windows screen. Includes a 48-hour trial; a one-time purchase covers up to two PCs.',
+      ja: 'Windows の画面上部にあるコンパクトなパネルから、メディア操作、ファイルトレイ、タイマー、メモ、コーディングエージェントの状態を確認できます。48 時間の試用があり、買い切りで PC 2 台まで利用できます。'
+    },
+    url: 'https://notchnook.win/', os: 'windows', category: 'productivity', price: 'paid'
+  },
+  {
     name: 'Maccy',
     desc: {
       zh: 'Mac 上简洁的剪贴板历史工具，开源免费、菜单栏图标加快捷键即可调出历史。设计哲学就是"做好一件事"，不像有些工具试图变成全能助手。',
