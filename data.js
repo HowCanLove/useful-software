@@ -713,6 +713,17 @@ const SOFTWARE = [
     url: 'https://handbrake.fr/', repo: 'HandBrake/HandBrake',os: 'cross', category: 'media', price: 'oss'
   },
   {
+    name: 'Klakk',
+    desc: {
+      zh: '在符合要求的 Windows 10/11 电脑上，打字时播放所选的键盘音效，共有 14 套音色。首次启动可试用三天，之后 US$6.99 买断，另计适用税。',
+      en: 'Play one of 14 typing sounds in your usual apps on supported Windows 10/11 PCs. Try it for three days from first launch, then buy it once for US$6.99 plus applicable tax.',
+      ja: '対応するWindows 10/11 PCで、14種類から選んだ音色を打鍵に合わせて再生。初回起動から3日間試用でき、継続利用はUS$6.99の買い切り（適用される税は別途）。'
+    },
+    url: 'https://tryklakk.com/en/windows/',
+    downloadUrl: 'https://tryklakk.com/download/klakk-windows.exe',
+    os: 'windows', category: 'media', price: 'paid'
+  },
+  {
     name: 'OBS Studio',
     desc: {
       zh: '专业级直播和录屏软件，B 站/Twitch/YouTube 主播标配，支持多场景切换、多源混合、滤镜、音频混音等专业功能。开源免费，硬件配置不算苛刻。',
