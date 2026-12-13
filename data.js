@@ -522,6 +522,33 @@ const SOFTWARE = [
     url: 'https://www.sourcetreeapp.com/', os: 'cross', category: 'dev', price: 'free'
   },
   {
+    name: 'NotchNook Pro',
+    desc: {
+      zh: '在 Mac 屏幕顶部集中管理音乐、文件和任务，并查看 Claude Code 和 Codex 会话。由 lo.cafe 开发。',
+      en: 'Puts music controls, files, tasks and Claude Code and Codex session status at the top of your Mac screen. Developed by lo.cafe (https://lo.cafe/).',
+      ja: 'Mac の画面上部で音楽、ファイル、タスク、Claude Code と Codex の状況を確認できます。 開発元は lo.cafe です。'
+    },
+    url: 'https://notchnook.pro/', os: 'macos', category: 'productivity', price: 'paid'
+  },
+  {
+    name: 'Magic Dock',
+    desc: {
+      zh: '可自定义的 macOS Dock，提供小组件、主题和可快速切换的工作区。由 lo.cafe 开发。',
+      en: 'A customizable macOS Dock with widgets, themes and switchable workspaces. Developed by lo.cafe (https://lo.cafe/).',
+      ja: 'ウィジェット、テーマ、切り替え可能なワークスペースを備えた macOS 用の Dock です。 開発元は lo.cafe です。'
+    },
+    url: 'https://magicdock.app/', os: 'macos', category: 'system', price: 'paid'
+  },
+  {
+    name: 'Lo-Rain',
+    desc: {
+      zh: '为 Mac 桌面添加雨雪、萤火虫和随太阳位置变化的动态背景。由 lo.cafe 开发。',
+      en: 'Brings rain, snow, fireflies and a sky that follows the sun to the Mac desktop. Developed by lo.cafe (https://lo.cafe/).',
+      ja: 'Mac のデスクトップに雨、雪、ホタル、太陽の動きに合わせて変わる空を表示します。 開発元は lo.cafe です。'
+    },
+    url: 'https://lorain.app/', os: 'macos', category: 'system', price: 'paid'
+  },
+  {
     name: 'Docker Desktop',
     desc: {
       zh: '本地跑容器、做开发环境隔离的标配，Windows 通过 WSL2 后端、Mac 通过自家 VM。个人和小公司免费，250 人以上的企业需付费。装一份等于解锁了几百种常用服务（数据库、消息队列、Web 服务器）秒级部署。',
